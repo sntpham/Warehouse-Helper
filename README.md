@@ -28,3 +28,5 @@ Screenshots are save in Gallery under Pipe directory
 <a href="https://www.flaticon.com/free-icons/ui" title="ui icons">Ui icons created by Smashicons - Flaticon</a>
 
 <a href="https://www.freepik.com/free-psd/premium-mobile-phone-screen-mockup-template_3891016.htm#query=mockup%20phone&position=6&from_view=keyword&track=ais">Image by rawpixel.com</a> on Freepik
+
+https://github.com/JMeneu/signlingo
